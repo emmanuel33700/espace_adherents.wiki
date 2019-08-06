@@ -2,7 +2,13 @@
 
 
 ## Fonctionnalité du futur produit
- a compléter
+
+| Backlog       |  API            |       Frontend |
+| :------------ | :-------------: |  :-------------: |
+| Colonne       |     Colonne     |        Colonne |
+| Alignée à     |   Alignée au    |      Alignée à |
+| Gauche        |     Centre      |         Droite |
+
 
 ## Architecture du produit
 a compléter
